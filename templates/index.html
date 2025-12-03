@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Ganadera - Lotes</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<h1>Lotes de Vacunos</h1>
+<p>Página informativa de una empresa que vende vacunos.</p>
+
+<!-- CATÁLOGO DE ANIMALES CON IMÁGENES -->
+<div class="galeria">
+
+    <div class="card">
+        <h2>Ternero/a</h2>
+        <img src="/static/img/ternero.jpg" alt="Ternero">
+        <p>Bovino joven generalmente al pie de la madre.</p>
+    </div>
+
+    <div class="card">
+        <h2>Novillito</h2>
+        <img src="/static/img/novillito.jpg" alt="Novillito">
+        <p>Macho castrado desde el destete hasta aproximadamente 2 años.</p>
+    </div>
+
+    <div class="card">
+        <h2>Novillo</h2>
+        <img src="/static/img/novillo.jpg" alt="Novillo">
+        <p>Macho castrado de más de 2 años.</p>
+    </div>
+
+    <div class="card">
+        <h2>Vaquillona</h2>
+        <img src="/static/img/vaquillona.jpg" alt="Vaquillona">
+        <p>Hembra desde el destete hasta su primera parición.</p>
+    </div>
+
+    <div class="card">
+        <h2>Vaca</h2>
+        <img src="/static/img/vaca.jpg" alt="Vaca">
+        <p>Hembra adulta.</p>
+    </div>
+
+    <div class="card">
+        <h2>Toro</h2>
+        <img src="/static/img/toro.jpg" alt="Toro">
+        <p>Macho entero (no castrado).</p>
+    </div>
+
+</div>
+
+<!-- FORMULARIO DE CONTACTO -->
+<h2 class="titulo-form">Formulario de consulta</h2>
+
+<form action="/guardar" method="POST" class="formulario">
+
+    <label>Nombre y Apellido</label>
+    <input type="text" name="nombre" required>
+
+    <label>Correo</label>
+    <input type="email" name="correo" required>
+
+    <label>Celular</label>
+    <input type="text" name="celular" required>
+
+    <label>Horario para llamar</label>
+    <input type="text" name="horario" required>
+
+    <label>Tipo de ganado que necesita</label>
+    <select name="ganado">
+        <option value="Ternero">Ternero</option>
+        <option value="Novillito">Novillito</option>
+        <option value="Novillo">Novillo</option>
+        <option value="Vaquillona">Vaquillona</option>
+        <option value="Vaca">Vaca</option>
+        <option value="Toro">Toro</option>
+    </select>
+
+    <button type="submit">Pedir más información</button>
+</form>
+
+</body>
+</html>
